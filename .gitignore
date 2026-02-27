@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Model checkpoints and training outputs
+models/
+results/
+lightning_logs/
+embeddings/
+gen_*/
+
+# Generated data files
+*.npy
+*.pkl
+*.joblib
+*.csv
+*.html
+*.png
+
+# Data splits (add your own data)
+data/
+
+# Misc
+*.xlsx
+*.txt
+seeds/
