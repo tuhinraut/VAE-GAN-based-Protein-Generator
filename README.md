@@ -59,23 +59,3 @@ python train.py
 ```bash
 python inference.py
 ```
-
-
-## Dependencies
-
-```
-torch
-pytorch-lightning
-pythae
-torchmetrics
-torch-optimizer
-numpy
-pandas
-scipy
-scikit-learn
-matplotlib
-seaborn
-plotly
-typer
-tqdm
-```
