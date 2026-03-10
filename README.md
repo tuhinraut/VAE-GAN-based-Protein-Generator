@@ -1,6 +1,6 @@
 # ProGenAT
 
-A protein sequence generative model using a hyperbolic (Poincaré disk) Variational Autoencoder with an adversarial training objective. The latent space lives on a Poincaré ball manifold, enabling hierarchical structure to emerge naturally from sequence data.
+A protein sequence generative model using a hyperbolic (Poincaré disk) Variational Autoencoder with an adversarial training objective. The latent space is projected onto a Poincaré ball and uncertainity is calculate dusing the embedding distance through Rienmann Manifold, enabling hierarchical structure to emerge naturally from sequence data.
 
 ## Architecture
 
